@@ -10,7 +10,7 @@ export default function Card({ products }) {
   const product = products.find((p) => p.id.toString() === id);
 
   if (!product) {
-    return <h1>المنتج غير موجود</h1>;
+    return <h3>المنتج غير موجود</h3>;
   }
 
   const containerRef = useRef(null);
