@@ -159,6 +159,7 @@ function App() {
   <Routes>
    <Route index element={<Home/> } />
    <Route path='/Nelis' element={<Nelis/>}/>
+   
     <Route path='/Card/:id' element={<Card products={products} />}/>
     <Route path='/Accessories' element={<Accessories/>}/>
     <Route path='/ComponCard' element={<ComponCard/>}/>

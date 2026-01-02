@@ -1,11 +1,11 @@
-export interface Product {
+export interface MovieInterface {
     id: number;
     title: string;
     price: number;
     image: string;
 }
 
-export interface Singleproductinterface {
+export interface SingleMovieInterface {
     id: number;
     title: string;
     price: number;

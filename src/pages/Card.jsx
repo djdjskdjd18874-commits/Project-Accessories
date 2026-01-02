@@ -2,6 +2,8 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useParams } from "react-router";
+import FavButton from "../componets/FavButton";
+import { FavoritesContextProvider } from "../context/FavoritesContext";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -49,6 +51,8 @@ export default function Card({ products }) {
   }, []);
 
   return (
+    <FavoritesContextProvider>
+
     <div className="row m-1" ref={containerRef}>
       {/* القسم الأيسر (الصورة) */}
       <div className="col-6 d-flex justify-content-center">
@@ -61,10 +65,13 @@ export default function Card({ products }) {
         <h4>{product.price}$</h4>
         <p>سلسله ستانلس ستيل من تصنيع فلوكه متوفره بسمك 1.5 مللي</p>
         <div className="d-flex flex-wrap gap-3">
-          <button className="red">اضافه الي السله</button>
+         <FavButton/>
           <button className="green">اشتري الان</button>
         </div>
       </div>
     </div>
+     </FavoritesContextProvider>
+
   );
 }
+
